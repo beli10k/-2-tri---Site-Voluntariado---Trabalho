@@ -1,0 +1,488 @@
+/* style.css */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    scroll-behavior:smooth;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+    background:#f5f7fb;
+    color:#0b2545;
+}
+
+/* HERO */
+
+.hero{
+    min-height:100vh;
+
+    background:
+    linear-gradient(rgba(5,20,40,0.82), rgba(5,20,40,0.82)),
+    url("https://images.unsplash.com/photo-1517486808906-6ca8b3f04846?q=80&w=1600&auto=format&fit=crop");
+
+    background-size:cover;
+    background-position:center;
+
+    display:flex;
+    flex-direction:column;
+}
+
+nav{
+    width:100%;
+
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+
+    padding:30px 8%;
+
+    position:fixed;
+
+    background:rgba(5,20,40,0.55);
+
+    backdrop-filter:blur(10px);
+
+    z-index:1000;
+}
+
+.logo{
+    color:#ff8c00;
+    font-size:40px;
+    font-weight:bold;
+}
+
+nav ul{
+    display:flex;
+    gap:35px;
+    list-style:none;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    font-size:22px;
+    transition:0.3s;
+}
+
+nav a:hover{
+    color:#ff8c00;
+}
+
+.hero-content{
+    flex:1;
+
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+
+    text-align:center;
+
+    padding:20px;
+}
+
+.mini-title{
+    color:#ff8c00;
+    font-size:24px;
+    font-weight:bold;
+
+    margin-bottom:25px;
+
+    letter-spacing:3px;
+}
+
+.hero-content h1{
+    color:white;
+
+    font-size:95px;
+
+    max-width:1000px;
+
+    line-height:1.1;
+
+    margin-bottom:30px;
+}
+
+.hero-content p{
+    color:white;
+
+    font-size:32px;
+
+    margin-bottom:45px;
+
+    max-width:800px;
+}
+
+.hero-btn{
+    background:#ff8c00;
+    color:white;
+
+    padding:22px 50px;
+
+    border-radius:50px;
+
+    text-decoration:none;
+
+    font-size:24px;
+    font-weight:bold;
+
+    transition:0.3s;
+}
+
+.hero-btn:hover{
+    background:#ff7700;
+    transform:translateY(-5px);
+}
+
+/* IMPACTO */
+
+.impacto{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+
+    gap:35px;
+
+    padding:80px 10%;
+
+    margin-top:-70px;
+}
+
+.impacto-card{
+    background:white;
+
+    padding:50px;
+
+    border-radius:30px;
+
+    text-align:center;
+
+    box-shadow:0 10px 30px rgba(0,0,0,0.08);
+}
+
+.impacto-card h2{
+    font-size:65px;
+    color:#ff8c00;
+    margin-bottom:15px;
+}
+
+.impacto-card p{
+    font-size:24px;
+}
+
+/* SEÇÕES */
+
+.voluntariado,
+.causas,
+.participar{
+    padding:130px 10%;
+}
+
+.titulo-section{
+    text-align:center;
+    margin-bottom:80px;
+}
+
+.titulo-section span{
+    color:#ff8c00;
+
+    font-weight:bold;
+
+    letter-spacing:3px;
+
+    font-size:22px;
+}
+
+.titulo-section h2{
+    font-size:70px;
+    margin:25px 0;
+}
+
+.titulo-section p{
+    max-width:900px;
+
+    margin:auto;
+
+    font-size:28px;
+
+    line-height:1.8;
+
+    color:#555;
+}
+
+/* CARDS */
+
+.causas-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(350px,1fr));
+
+    gap:35px;
+}
+
+.causa-card{
+    background:white;
+
+    border-radius:30px;
+
+    overflow:hidden;
+
+    box-shadow:0 10px 30px rgba(0,0,0,0.08);
+
+    transition:0.3s;
+}
+
+.causa-card:hover{
+    transform:translateY(-10px);
+}
+
+.causa-card img{
+    width:100%;
+    height:280px;
+    object-fit:cover;
+}
+
+.causa-info{
+    padding:35px;
+}
+
+.causa-info h3{
+    font-size:36px;
+    margin-bottom:20px;
+}
+
+.causa-info p{
+    font-size:22px;
+    line-height:1.8;
+    color:#555;
+}
+
+/* PROJETO */
+
+.projeto{
+    background:#0b2545;
+    padding:130px 10%;
+}
+
+.branco h2,
+.branco p{
+    color:white;
+}
+
+.projeto-container{
+    display:flex;
+    align-items:center;
+    gap:70px;
+    flex-wrap:wrap;
+}
+
+.projeto-container img{
+    width:100%;
+    max-width:600px;
+
+    border-radius:30px;
+}
+
+.projeto-texto{
+    flex:1;
+    color:white;
+}
+
+.projeto-texto h3{
+    color:#ff8c00;
+
+    font-size:55px;
+
+    margin-bottom:30px;
+}
+
+.projeto-texto p{
+    font-size:28px;
+    line-height:1.8;
+    margin-bottom:30px;
+}
+
+.infos{
+    display:flex;
+    flex-wrap:wrap;
+    gap:25px;
+
+    margin-bottom:45px;
+}
+
+.info-box{
+    background:white;
+    color:#0b2545;
+
+    padding:30px;
+
+    border-radius:20px;
+
+    min-width:200px;
+}
+
+.info-box strong{
+    display:block;
+
+    margin-bottom:10px;
+
+    color:#ff8c00;
+
+    font-size:22px;
+}
+
+.info-box span{
+    font-size:20px;
+}
+
+.atividades h4{
+    margin-bottom:25px;
+    font-size:35px;
+}
+
+.atividades li{
+    margin-bottom:18px;
+    font-size:24px;
+}
+
+/* FORM */
+
+form{
+    max-width:800px;
+    margin:auto;
+
+    display:flex;
+    flex-direction:column;
+    gap:25px;
+}
+
+form input{
+    padding:24px;
+
+    border-radius:18px;
+
+    border:2px solid #ddd;
+
+    font-size:22px;
+}
+
+form button{
+    padding:24px;
+
+    border:none;
+
+    background:#ff8c00;
+    color:white;
+
+    border-radius:18px;
+
+    font-size:24px;
+    font-weight:bold;
+
+    cursor:pointer;
+
+    transition:0.3s;
+}
+
+form button:hover{
+    background:#ff7700;
+}
+
+#mensagem{
+    text-align:center;
+
+    margin-top:35px;
+
+    font-size:28px;
+
+    font-weight:bold;
+
+    color:#0b2545;
+}
+
+/* DESENVOLVEDOR */
+
+.desenvolvedor{
+    background:#061526;
+
+    padding:130px 10%;
+}
+
+.dev-box{
+    display:flex;
+    align-items:center;
+    gap:45px;
+
+    background:#0b2545;
+
+    padding:60px;
+
+    border-radius:35px;
+
+    color:white;
+
+    flex-wrap:wrap;
+}
+
+.dev-box img{
+    width:250px;
+
+    border-radius:50%;
+
+    border:6px solid #ff8c00;
+}
+
+.dev-box p{
+    font-size:26px;
+    margin-bottom:18px;
+}
+
+/* FOOTER */
+
+footer{
+    background:#04101d;
+
+    color:white;
+
+    text-align:center;
+
+    padding:35px;
+
+    font-size:22px;
+}
+
+/* RESPONSIVO */
+
+@media(max-width:900px){
+
+    .hero-content h1{
+        font-size:55px;
+    }
+
+    .hero-content p{
+        font-size:24px;
+    }
+
+    nav{
+        flex-direction:column;
+        gap:20px;
+    }
+
+    nav ul{
+        flex-wrap:wrap;
+        justify-content:center;
+    }
+
+    .titulo-section h2{
+        font-size:45px;
+    }
+
+    .titulo-section p{
+        font-size:22px;
+    }
+
+    .projeto-texto h3{
+        font-size:40px;
+    }
+
+}
