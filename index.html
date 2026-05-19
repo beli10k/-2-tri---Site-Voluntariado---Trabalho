@@ -6,11 +6,19 @@
     <title>Mãos que Alimentam</title>
 
     <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
 </head>
+
 <body>
 
-    <div class="background-glow glow1"></div>
-    <div class="background-glow glow2"></div>
+    <div class="cursor"></div>
+
+    <div class="bg-glow glow1"></div>
+    <div class="bg-glow glow2"></div>
 
     <header class="hero">
 
@@ -21,145 +29,159 @@
             </div>
 
             <ul>
-                <li><a href="#voluntariado">Voluntariado</a></li>
+                <li><a href="#sobre">Sobre</a></li>
                 <li><a href="#causa">Causa</a></li>
+                <li><a href="#dados">Dados</a></li>
                 <li><a href="#projeto">Projeto</a></li>
                 <li><a href="#participar">Participar</a></li>
             </ul>
 
         </nav>
 
-        <div class="hero-content">
+        <div class="hero-content fade-up">
 
-            <span class="mini-title">
+            <span class="tag">
                 COLÉGIO PAULO DE TARSO
             </span>
 
             <h1>
-                Transformando solidariedade em impacto real
+                Pequenas ações geram grandes mudanças.
             </h1>
 
             <p>
-                Um projeto criado para conectar estudantes, comunidade e solidariedade.
+                Projeto voluntário criado para arrecadar alimentos
+                e ajudar famílias em situação de vulnerabilidade social.
             </p>
 
-            <a href="#participar" class="hero-btn">
-                Participar Agora
-            </a>
+            <div class="hero-buttons">
 
+                <a href="#participar" class="btn-primary">
+                    Quero Participar
+                </a>
+
+                <a href="#projeto" class="btn-secondary">
+                    Conhecer Projeto
+                </a>
+
+            </div>
+
+        </div>
+
+        <div class="scroll-indicator">
+            ↓ Role para explorar
         </div>
 
     </header>
 
-    <section class="impacto">
+    <section class="contador-section fade-up">
 
-        <div class="impacto-card destaque">
+        <div class="contador-card">
             <h2 id="contador">0</h2>
             <p>Voluntários inscritos</p>
         </div>
 
-        <div class="impacto-card">
+        <div class="contador-card">
             <h2>+200kg</h2>
-            <p>Meta de alimentos arrecadados</p>
+            <p>Meta de alimentos</p>
         </div>
 
-        <div class="impacto-card">
+        <div class="contador-card">
             <h2>50+</h2>
             <p>Famílias ajudadas</p>
         </div>
 
     </section>
 
-    <section class="estatisticas">
+    <section id="sobre" class="sobre fade-up">
 
-        <div class="estatistica-card">
+        <div class="titulo">
+            <span class="tag">SOBRE A ESCOLA</span>
+            <h2>Colégio Paulo de Tarso</h2>
+        </div>
 
-            <h2>1 em cada 3</h2>
+        <div class="sobre-container">
 
-            <p>
-                famílias brasileiras já enfrentaram insegurança alimentar.
-            </p>
+            <div class="sobre-texto">
+
+                <p>
+                    O projeto será realizado no Colégio Paulo de Tarso,
+                    localizado na Rua Mazzini, 65 em São Paulo.
+                </p>
+
+                <p>
+                    A escola irá arrecadar alimentos, organizar cestas básicas
+                    e realizar a entrega para famílias da comunidade.
+                </p>
+
+                <p>
+                    Professores, alunos e funcionários participarão como voluntários.
+                </p>
+
+            </div>
+
+            <img src="download (5).jpg" class="foto-escola">
 
         </div>
 
-        <div class="estatistica-card">
+        <div class="mapa">
 
-            <h2>70%</h2>
-
-            <p>
-                das ações sociais dependem de trabalho voluntário.
-            </p>
-
-        </div>
-
-        <div class="estatistica-card">
-
-            <h2>2026</h2>
-
-            <p>
-                Ano Internacional dos Voluntários.
-            </p>
+            <iframe 
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d7314.297963321409!2d-46.63550380642089!3d-23.563092200000007!2m3!1f0!2f0!3f0!2m3!1i1024!2i768!4f13.1!3m3!1m2!1s0x94ce590cc06fadd7%3A0xfc815f17565a6b2!2sCol%C3%A9gio%20Paulo%20de%20Tarso!5e0!3m2!1spt-BR!2sbr!4v1779199542005!5m2!1spt-BR!2sbr"
+            width="100%"
+            height="450"
+            style="border:0;"
+            allowfullscreen=""
+            loading="lazy">
+            </iframe>
 
         </div>
 
     </section>
 
-    <section id="causa" class="causas">
+    <section id="causa" class="causa fade-up">
 
-        <div class="titulo-area">
-
-            <span class="section-tag">NOSSA CAUSA</span>
-
-            <h2>Combater a fome através da solidariedade</h2>
-
+        <div class="titulo">
+            <span class="tag">NOSSA CAUSA</span>
+            <h2>Combate à fome</h2>
         </div>
 
-        <div class="cards-grid">
+        <div class="cards">
 
-            <div class="causa-card">
+            <div class="card tilt-card">
 
                 <img src="https://images.unsplash.com/photo-1593113630400-ea4288922497?q=80&w=1200&auto=format&fit=crop">
 
                 <div class="card-texto">
-
-                    <h3>Combate à fome</h3>
-
+                    <h3>Solidariedade</h3>
                     <p>
-                        Muitas famílias enfrentam dificuldades para conseguir alimentação básica.
+                        Pequenas atitudes podem mudar vidas.
                     </p>
-
                 </div>
 
             </div>
 
-            <div class="causa-card">
+            <div class="card tilt-card">
 
                 <img src="https://images.unsplash.com/photo-1559027615-cd4628902d4a?q=80&w=1200&auto=format&fit=crop">
 
                 <div class="card-texto">
-
-                    <h3>Ajuda comunitária</h3>
-
+                    <h3>Comunidade</h3>
                     <p>
-                        Estudantes unidos para transformar vidas.
+                        Escola e comunidade trabalhando juntas.
                     </p>
-
                 </div>
 
             </div>
 
-            <div class="causa-card">
+            <div class="card tilt-card">
 
                 <img src="https://images.unsplash.com/photo-1517486808906-6ca8b3f04846?q=80&w=1200&auto=format&fit=crop">
 
                 <div class="card-texto">
-
-                    <h3>Transformação social</h3>
-
+                    <h3>Transformação</h3>
                     <p>
-                        Pequenas ações criam grandes mudanças.
+                        O voluntariado cria impacto social real.
                     </p>
-
                 </div>
 
             </div>
@@ -168,63 +190,74 @@
 
     </section>
 
-    <section class="timeline">
+    <section id="dados" class="dados fade-up">
 
-        <div class="titulo-area">
-
-            <span class="section-tag">COMO FUNCIONARÁ</span>
-
-            <h2>Etapas da ação voluntária</h2>
-
+        <div class="titulo">
+            <span class="tag">DADOS IMPORTANTES</span>
+            <h2>Por que ajudar?</h2>
         </div>
 
-        <div class="timeline-container">
+        <div class="dados-grid">
 
-            <div class="timeline-box">
-
-                <span>1</span>
-
-                <h3>Arrecadação</h3>
-
-                <p>
-                    Os alunos irão arrecadar alimentos.
-                </p>
-
+            <div class="dados-card">
+                <h3>33 milhões</h3>
+                <p>de brasileiros enfrentam insegurança alimentar.</p>
+                <span>Fonte: Rede PENSSAN</span>
             </div>
 
-            <div class="timeline-box">
-
-                <span>2</span>
-
-                <h3>Organização</h3>
-
-                <p>
-                    Os voluntários irão separar as cestas básicas.
-                </p>
-
+            <div class="dados-card">
+                <h3>125 milhões</h3>
+                <p>dependem de ajuda alimentar no Brasil.</p>
+                <span>Fonte: ONU Brasil</span>
             </div>
 
-            <div class="timeline-box">
-
-                <span>3</span>
-
-                <h3>Entrega</h3>
-
-                <p>
-                    As famílias receberão as doações.
-                </p>
-
+            <div class="dados-card">
+                <h3>70%</h3>
+                <p>das ações sociais dependem de voluntários.</p>
+                <span>Fonte: IBGE</span>
             </div>
 
         </div>
 
     </section>
 
-    <section id="participar" class="participar">
+    <section id="projeto" class="projeto fade-up">
 
-        <span class="section-tag">PARTICIPE</span>
+        <div class="titulo">
+            <span class="tag">PROJETO</span>
+            <h2>Como funcionará</h2>
+        </div>
 
-        <h2>Faça parte dessa corrente do bem</h2>
+        <div class="timeline">
+
+            <div class="timeline-card">
+                <span>1</span>
+                <h3>Arrecadação</h3>
+                <p>Os alunos arrecadarão alimentos.</p>
+            </div>
+
+            <div class="timeline-card">
+                <span>2</span>
+                <h3>Organização</h3>
+                <p>Os voluntários montarão as cestas.</p>
+            </div>
+
+            <div class="timeline-card">
+                <span>3</span>
+                <h3>Entrega</h3>
+                <p>As famílias receberão as doações.</p>
+            </div>
+
+        </div>
+
+    </section>
+
+    <section id="participar" class="participar fade-up">
+
+        <div class="titulo">
+            <span class="tag">PARTICIPE</span>
+            <h2>Faça parte dessa corrente do bem</h2>
+        </div>
 
         <form id="formulario">
 
@@ -246,45 +279,41 @@
 
     </section>
 
-    <section class="motivacao">
+    <section class="dev fade-up">
 
-        <div class="motivacao-box">
+        <div class="dev-card">
 
-            <h2>
-                “A solidariedade é o amor em movimento.”
-            </h2>
-
-            <p>
-                Faça parte dessa corrente do bem.
-            </p>
-
-        </div>
-
-    </section>
-
-    <section class="desenvolvedor">
-
-        <div class="dev-box">
-
-            <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?q=80&w=600&auto=format&fit=crop">
+            <img src="https://avatars.githubusercontent.com/u/9919?s=400&v=4">
 
             <div>
 
-                <span class="section-tag">DESENVOLVEDORA</span>
+                <span class="tag">DESENVOLVEDORA</span>
 
-                <h2>Sobre o desenvolvimento</h2>
+                <h2>
+                    Isabele Ferreira de Lemos
+                </h2>
 
-                <p><strong>Nome:</strong> Isabele Ferreira de Lemos</p>
+                <p>
+                    2º ano do Ensino Médio Técnico.
+                </p>
 
-                <p><strong>Turma:</strong> 2º ano do Ensino Médio Técnico</p>
+                <p>
+                    Tecnologias utilizadas: HTML, CSS e JavaScript.
+                </p>
 
-                <p><strong>Tecnologias:</strong> HTML, CSS e JavaScript</p>
+                <a href="https://github.com/" target="_blank">
+                    Meu GitHub
+                </a>
 
             </div>
 
         </div>
 
     </section>
+
+    <button class="topo" id="topoBtn">
+        ↑
+    </button>
 
     <footer>
         © 2026 - Projeto voluntário Colégio Paulo de Tarso
